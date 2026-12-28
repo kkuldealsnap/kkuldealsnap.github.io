@@ -276,7 +276,7 @@
   .btn-detail.is-open { border-color: var(--wine-line); color: var(--wine); background: var(--wine-soft); }
   .btn-detail.is-open .chev { transform: rotate(180deg); }
 
-  /* ── 자세히 보기 패널 ──────────────────────── */
+  /* ── 방법 보기 패널 ──────────────────────── */
   .card-detail { margin-top: 14px; border-top: 1px dashed var(--line-strong); padding-top: 14px; }
   .detail-inner { animation: detailIn .22s ease both; }
   @keyframes detailIn { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
@@ -320,6 +320,15 @@
   .meta-tag.ok { color: var(--green); background: var(--green-soft); border-color: #CDE7DB; }
   .meta-tag.star { color: #A86A16; background: var(--amber-soft); border-color: var(--amber-line); }
   .cta-note { margin: 10px 0 0; font-size: 11px; color: var(--muted-2); line-height: 1.5; }
+  .btn-guide {
+    display: flex; align-items: center; justify-content: center; gap: 5px;
+    width: 100%; height: 40px; margin-top: 12px; padding: 0 12px; border-radius: 12px;
+    border: 1px solid var(--wine-line); background: var(--wine-soft); color: var(--wine);
+    font-size: 12.5px; font-weight: 800; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .1s ease;
+  }
+  .btn-guide:hover { background: #F5DDE6; border-color: var(--wine); color: var(--wine-dark); }
+  .btn-guide:active { transform: translateY(1px); }
 
   /* ── 빈 상태 ───────────────────────────────── */
   .empty-state {
@@ -492,7 +501,7 @@
       </div>
       <div class="filter-foot">
         <p class="filter-count" id="filter-count" aria-live="polite">특가 5건</p>
-        <p class="filter-hint">카드의 <b>자세히 보기</b>에서 할인표·주의사항 확인</p>
+        <p class="filter-hint">카드의 <b>방법 보기</b>에서 할인표·주의사항 확인</p>
       </div>
     </div>
   </section>
@@ -521,8 +530,8 @@
             <div class="price-main"><span class="price-kicker">실결제 기준 최종가</span><span class="price-now">613,800<small>원</small></span></div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-buy" href="https://m.blog.naver.com/yeosacart/224530185781" target="_blank" rel="noopener sponsored" data-item="LG 디오스 식기세척기 DUB61TBE" aria-label="LG 디오스 식기세척기 DUB61TBE 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
-            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-1" data-detail-toggle><span class="toggle-label">자세히 보기</span><span class="chev" aria-hidden="true">▾</span></button>
+            <a class="btn btn-buy" href="https://saleinfo.co.kr/pQIPR1" target="_blank" rel="noopener sponsored" data-item="LG 디오스 식기세척기 DUB61TBE" aria-label="LG 디오스 식기세척기 DUB61TBE 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
+            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-1" data-detail-toggle><span class="toggle-label">방법 보기</span><span class="chev" aria-hidden="true">▾</span></button>
           </div>
           <div class="card-detail" id="detail-1" hidden>
             <div class="detail-inner">
@@ -540,7 +549,8 @@
               </ul>
               <p class="check-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>오픈마켓 최저(63.9만~) 대비 약 2.6만 원 저렴</span></p>
               <p class="detail-meta"><span class="meta-tag">D-3 · ~12/31 마감</span><span class="meta-tag">2026.12.28 기준</span><span class="meta-tag ok">✓ 실결제 검증</span></p>
-              <p class="cta-note">제휴 링크 · 블로그에서 조건 확인 · 새 창으로 이동합니다</p>
+              <a class="btn-guide" href="https://m.blog.naver.com/yeosacart/224530185781" target="_blank" rel="noopener sponsored" data-guide-item="LG 디오스 식기세척기 DUB61TBE" aria-label="LG 디오스 식기세척기 DUB61TBE 할인 받는 법 블로그 글 보기 (새 창)">할인 받는 법 블로그 글 보기<span class="btn-ext" aria-hidden="true">↗</span></a>
+              <p class="cta-note">구매 링크는 제휴 링크 포함 · 모든 링크 새 창으로 이동합니다</p>
             </div>
           </div>
         </div>
@@ -566,8 +576,8 @@
             <div class="price-main"><span class="price-kicker">실결제 기준 최종가</span><span class="price-now">1,403,600<small>원</small></span></div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-buy" href="https://m.blog.naver.com/yeosacart/224528854608" target="_blank" rel="noopener sponsored" data-item="LG 75인치 QNED TV 75QNED65ABA" aria-label="LG 75인치 QNED TV 75QNED65ABA 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
-            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-2" data-detail-toggle><span class="toggle-label">자세히 보기</span><span class="chev" aria-hidden="true">▾</span></button>
+            <a class="btn btn-buy" href="https://saleinfo.co.kr/wAKekX" target="_blank" rel="noopener sponsored" data-item="LG 75인치 QNED TV 75QNED65ABA" aria-label="LG 75인치 QNED TV 75QNED65ABA 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
+            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-2" data-detail-toggle><span class="toggle-label">방법 보기</span><span class="chev" aria-hidden="true">▾</span></button>
           </div>
           <div class="card-detail" id="detail-2" hidden>
             <div class="detail-inner">
@@ -585,7 +595,8 @@
               </ul>
               <p class="stock-line"><span class="stock-inline">스탠드형 22개 잔여(12/28 기준)</span></p>
               <p class="detail-meta"><span class="meta-tag">D-3 · ~12/31 마감</span><span class="meta-tag">2026.12.28 기준</span></p>
-              <p class="cta-note">제휴 링크 · 블로그에서 조건 확인 · 새 창으로 이동합니다</p>
+              <a class="btn-guide" href="https://m.blog.naver.com/yeosacart/224528854608" target="_blank" rel="noopener sponsored" data-guide-item="LG 75인치 QNED TV 75QNED65ABA" aria-label="LG 75인치 QNED TV 75QNED65ABA 할인 받는 법 블로그 글 보기 (새 창)">할인 받는 법 블로그 글 보기<span class="btn-ext" aria-hidden="true">↗</span></a>
+              <p class="cta-note">구매 링크는 제휴 링크 포함 · 모든 링크 새 창으로 이동합니다</p>
             </div>
           </div>
         </div>
@@ -610,8 +621,8 @@
             <div class="price-main"><span class="price-kicker">실결제 기준 최종가</span><span class="price-now">3,059,700<small>원</small></span></div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-buy" href="https://m.blog.naver.com/yeosacart/224527437266" target="_blank" rel="noopener sponsored" data-item="LG 그램 Pro 16Z90TP-KD7WK" aria-label="LG 그램 Pro 16Z90TP-KD7WK 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
-            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-3" data-detail-toggle><span class="toggle-label">자세히 보기</span><span class="chev" aria-hidden="true">▾</span></button>
+            <a class="btn btn-buy" href="https://saleinfo.co.kr/PdPQcX" target="_blank" rel="noopener sponsored" data-item="LG 그램 Pro 16Z90TP-KD7WK" aria-label="LG 그램 Pro 16Z90TP-KD7WK 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
+            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-3" data-detail-toggle><span class="toggle-label">방법 보기</span><span class="chev" aria-hidden="true">▾</span></button>
           </div>
           <div class="card-detail" id="detail-3" hidden>
             <div class="detail-inner">
@@ -630,7 +641,8 @@
               </ul>
               <p class="check-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>오픈마켓 최저(3,286,970원~) 대비 약 22.7만 원 저렴</span></p>
               <p class="detail-meta"><span class="meta-tag">D-3 · ~12/31 마감</span><span class="meta-tag">2026.12.28 기준</span><span class="meta-tag ok">✓ 실결제 검증</span></p>
-              <p class="cta-note">제휴 링크 · 블로그에서 조건 확인 · 새 창으로 이동합니다</p>
+              <a class="btn-guide" href="https://m.blog.naver.com/yeosacart/224527437266" target="_blank" rel="noopener sponsored" data-guide-item="LG 그램 Pro 16Z90TP-KD7WK" aria-label="LG 그램 Pro 16Z90TP-KD7WK 할인 받는 법 블로그 글 보기 (새 창)">할인 받는 법 블로그 글 보기<span class="btn-ext" aria-hidden="true">↗</span></a>
+              <p class="cta-note">구매 링크는 제휴 링크 포함 · 모든 링크 새 창으로 이동합니다</p>
             </div>
           </div>
         </div>
@@ -655,8 +667,8 @@
             <div class="price-main"><span class="price-kicker">실결제 기준 최종가</span><span class="price-now">1,150,500<small>원</small></span></div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-buy" href="https://m.blog.naver.com/yeosacart/224527434954" target="_blank" rel="noopener sponsored" data-item="LG 퓨리케어 오브제컬렉션 정수기 WD525ACB" aria-label="LG 퓨리케어 오브제컬렉션 정수기 WD525ACB 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
-            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-4" data-detail-toggle><span class="toggle-label">자세히 보기</span><span class="chev" aria-hidden="true">▾</span></button>
+            <a class="btn btn-buy" href="https://saleinfo.co.kr/4VGA41" target="_blank" rel="noopener sponsored" data-item="LG 퓨리케어 오브제컬렉션 정수기 WD525ACB" aria-label="LG 퓨리케어 오브제컬렉션 정수기 WD525ACB 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
+            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-4" data-detail-toggle><span class="toggle-label">방법 보기</span><span class="chev" aria-hidden="true">▾</span></button>
           </div>
           <div class="card-detail" id="detail-4" hidden>
             <div class="detail-inner">
@@ -674,7 +686,8 @@
               </ul>
               <p class="check-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>오픈마켓 최저(1,287,000원) 대비 약 13.6만 원 저렴</span></p>
               <p class="detail-meta"><span class="meta-tag">D-3 · ~12/31 마감</span><span class="meta-tag">2026.12.28 기준</span><span class="meta-tag ok">✓ 실결제 검증</span></p>
-              <p class="cta-note">제휴 링크 · 블로그에서 조건 확인 · 새 창으로 이동합니다</p>
+              <a class="btn-guide" href="https://m.blog.naver.com/yeosacart/224527434954" target="_blank" rel="noopener sponsored" data-guide-item="LG 퓨리케어 오브제컬렉션 정수기 WD525ACB" aria-label="LG 퓨리케어 오브제컬렉션 정수기 WD525ACB 할인 받는 법 블로그 글 보기 (새 창)">할인 받는 법 블로그 글 보기<span class="btn-ext" aria-hidden="true">↗</span></a>
+              <p class="cta-note">구매 링크는 제휴 링크 포함 · 모든 링크 새 창으로 이동합니다</p>
             </div>
           </div>
         </div>
@@ -699,8 +712,8 @@
             <div class="price-main"><span class="price-kicker">실결제 기준 최종가</span><span class="price-now">2,148,300<small>원</small></span></div>
           </div>
           <div class="card-actions">
-            <a class="btn btn-buy" href="https://blog.naver.com/yeosacart/224533351586" target="_blank" rel="noopener sponsored" data-item="LG 디오스 AI 오브제컬렉션 870L 냉장고 T876MEE1H1" aria-label="LG 디오스 AI 오브제컬렉션 870L 냉장고 T876MEE1H1 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
-            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-5" data-detail-toggle><span class="toggle-label">자세히 보기</span><span class="chev" aria-hidden="true">▾</span></button>
+            <a class="btn btn-buy" href="https://saleinfo.co.kr/m2RNv6" target="_blank" rel="noopener sponsored" data-item="LG 디오스 AI 오브제컬렉션 870L 냉장고 T876MEE1H1" aria-label="LG 디오스 AI 오브제컬렉션 870L 냉장고 T876MEE1H1 구매 링크 (새 창)">구매 링크<span class="btn-ext" aria-hidden="true">↗</span></a>
+            <button class="btn btn-detail" type="button" aria-expanded="false" aria-controls="detail-5" data-detail-toggle><span class="toggle-label">방법 보기</span><span class="chev" aria-hidden="true">▾</span></button>
           </div>
           <div class="card-detail" id="detail-5" hidden>
             <div class="detail-inner">
@@ -719,7 +732,8 @@
               </ul>
               <p class="check-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg><span>오픈마켓 최저(2,189,340원~) 대비 약 4.1만 원 저렴</span></p>
               <p class="detail-meta"><span class="meta-tag">D-3 · ~12/31 마감</span><span class="meta-tag">2026.12.28 기준</span><span class="meta-tag ok">✓ 실결제 검증</span><span class="meta-tag star">★ 4.9</span></p>
-              <p class="cta-note">제휴 링크 · 블로그에서 조건 확인 · 새 창으로 이동합니다</p>
+              <a class="btn-guide" href="https://m.blog.naver.com/yeosacart/224533351586" target="_blank" rel="noopener sponsored" data-guide-item="LG 디오스 AI 오브제컬렉션 870L 냉장고 T876MEE1H1" aria-label="LG 디오스 AI 오브제컬렉션 870L 냉장고 T876MEE1H1 할인 받는 법 블로그 글 보기 (새 창)">할인 받는 법 블로그 글 보기<span class="btn-ext" aria-hidden="true">↗</span></a>
+              <p class="cta-note">구매 링크는 제휴 링크 포함 · 모든 링크 새 창으로 이동합니다</p>
             </div>
           </div>
         </div>
@@ -1154,7 +1168,7 @@
     applyFilters();
     if (statTotal) { statTotal.textContent = cards.length; }
 
-    /* ── 자세히 보기 아코디언 ── */
+    /* ── 방법 보기 아코디언 ── */
     Array.prototype.slice.call(document.querySelectorAll('[data-detail-toggle]')).forEach(function (btn) {
       btn.addEventListener('click', function () {
         var id = btn.getAttribute('aria-controls');
@@ -1165,7 +1179,7 @@
         btn.classList.toggle('is-open', !open);
         panel.hidden = open;
         var label = btn.querySelector('.toggle-label');
-        if (label) label.textContent = open ? '자세히 보기' : '접기';
+        if (label) label.textContent = open ? '방법 보기' : '접기';
       });
     });
 
@@ -1218,6 +1232,15 @@
       a.addEventListener('click', function () {
         if (typeof gtag === 'function') {
           gtag('event', 'deal_click', { item_name: a.getAttribute('data-item') });
+        }
+      });
+    });
+
+    /* ── GA4 blog_guide_click ── */
+    document.querySelectorAll('a[data-guide-item]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (typeof gtag === 'function') {
+          gtag('event', 'blog_guide_click', { item_name: a.getAttribute('data-guide-item') });
         }
       });
     });
